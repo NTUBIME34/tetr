@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tetris</title>
+  </head>
+  <body>
+    <div id="app">
+      <h1 class="title">TETRIS</h1>
+      <div class="layout">
+        <div class="board-wrap">
+          <canvas id="board"></canvas>
+          <div id="overlay" class="overlay">
+            <div id="overlay-title" class="overlay-title">TETRIS</div>
+            <div id="overlay-hint" class="overlay-hint">按 Start 或 Enter 開始</div>
+          </div>
+        </div>
+        <aside class="sidebar">
+          <section class="panel">
+            <h2>Next</h2>
+            <canvas id="next" width="120" height="120"></canvas>
+          </section>
+          <section class="panel stats">
+            <div class="stat"><span>Score</span><strong id="score">0</strong></div>
+            <div class="stat"><span>Level</span><strong id="level">1</strong></div>
+            <div class="stat"><span>Lines</span><strong id="lines">0</strong></div>
+          </section>
+          <section class="panel controls">
+            <button id="btn-start">Start</button>
+            <button id="btn-pause">Pause</button>
+            <button id="btn-restart">Restart</button>
+          </section>
+          <section class="panel help">
+            <h2>操作</h2>
+            <ul>
+              <li>← → 移動</li>
+              <li>↑ 旋轉</li>
+              <li>↓ 軟降</li>
+              <li>Space 硬降</li>
+              <li>P 暫停</li>
+              <li>R 重新開始</li>
+            </ul>
+          </section>
+        </aside>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

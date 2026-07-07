@@ -1,0 +1,147 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", "PingFang TC", system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1c2333, #05070d 70%);
+  color: #e6edf3;
+}
+
+#app {
+  padding: 24px;
+  text-align: center;
+}
+
+.title {
+  margin: 0 0 16px;
+  letter-spacing: 12px;
+  font-size: 28px;
+  color: #00e5ff;
+  text-shadow: 0 0 12px rgba(0, 229, 255, 0.6);
+}
+
+.layout {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.board-wrap {
+  position: relative;
+  line-height: 0;
+}
+
+#board {
+  border: 2px solid #30363d;
+  border-radius: 6px;
+  background: #0d1117;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  background: rgba(5, 7, 13, 0.78);
+  border-radius: 6px;
+  line-height: 1.4;
+}
+
+.overlay.hidden {
+  display: none;
+}
+
+.overlay-title {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: 6px;
+  color: #00e5ff;
+}
+
+.overlay-hint {
+  font-size: 14px;
+  color: #8b949e;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 170px;
+}
+
+.panel {
+  background: rgba(22, 27, 34, 0.85);
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.panel h2 {
+  margin: 0 0 8px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: #8b949e;
+}
+
+#next {
+  background: #0d1117;
+  border-radius: 4px;
+}
+
+.stats .stat {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 14px;
+}
+
+.stats .stat span {
+  color: #8b949e;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.controls button {
+  padding: 8px 0;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  background: #21262d;
+  color: #e6edf3;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.controls button:hover {
+  background: #30363d;
+}
+
+.help ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-align: left;
+  font-size: 13px;
+  color: #8b949e;
+  line-height: 1.9;
+}
